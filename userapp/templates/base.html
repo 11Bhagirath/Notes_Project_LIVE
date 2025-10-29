@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Notes App{% endblock %}</title>
+    <link rel="shortcut icon" href="/static/Images/favicon.png" type="image/x-icon" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-yellow-100 font-sans">
+    <!-- 🌟 Navbar -->
+    <nav class="bg-gray-900 text-white sticky top-0 z-50 shadow-lg">
+      <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+        <a href="/" class="flex items-center space-x-2">
+          <img src="/static/Images/applogo.png" alt="Logo" class="h-8 w-8" />
+          <span class="font-bold text-lg">Notes App</span>
+        </a>
+
+        <div class="hidden md:flex space-x-6 mx-auto">
+          <a href="/" class="hover:text-yellow-400">Home</a>
+          <a href="/notes" class="hover:text-yellow-400">Notes</a>
+          <a href="/about" class="hover:text-yellow-400">About Us</a>
+          <a href="/contact" class="hover:text-yellow-400">Contact</a>
+        </div>
+
+        <div class="hidden md:flex items-center space-x-2">
+          {% if user is none %}
+            <a href="/login" class="bg-green-500 px-3 py-1 rounded hover:bg-green-600">Login</a>
+            <a href="/signup" class="bg-red-500 px-3 py-1 rounded hover:bg-red-600">Sign Up</a>
+          {% else %}
+            <div class="relative group">
+              <button class="bg-yellow-500 px-3 py-1 rounded text-black inline-flex items-center">
+                {{ user }}
+                <svg class="ml-2 h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                </svg>
+              </button>
+              <ul class="absolute right-0 mt-2 w-40 bg-white text-gray-800 rounded shadow-lg hidden group-hover:block">
+                <li><a href="/profile" class="block px-4 py-2 hover:bg-gray-100">Update Profile</a></li>
+                <li><a href="/userlogout" class="block px-4 py-2 hover:bg-gray-100">Logout</a></li>
+              </ul>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </nav>
+
+    <!-- 🌈 Page Content Block -->
+    <main>
+      {% block content %}{% endblock %}
+    </main>
+
+    <!-- 🧭 Footer -->
+    <footer class="bg-gray-900 text-white py-8 mt-12">
+      <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-6">
+        <div>
+          <h4 class="font-bold text-lg mb-2">AppNote</h4>
+          <p class="text-sm text-gray-400">Your digital notebook for ideas, tasks, and creativity.</p>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-2">Quick Links</h4>
+          <ul class="space-y-2 text-sm text-gray-300">
+            <li><a href="/" class="hover:text-yellow-400">Home</a></li>
+            <li><a href="/notes" class="hover:text-yellow-400">Notes</a></li>
+            <li><a href="/about" class="hover:text-yellow-400">About Us</a></li>
+            <li><a href="/contact" class="hover:text-yellow-400">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-2">Follow Us</h4>
+          <div class="flex space-x-4 text-sm text-gray-300">
+            <a href="#" class="hover:text-yellow-400">Instagram</a>
+            <a href="#" class="hover:text-yellow-400">Twitter</a>
+            <a href="#" class="hover:text-yellow-400">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="text-center text-sm text-gray-500 mt-6">
+        &copy; 2025 AppNote. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>

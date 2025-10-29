@@ -1,0 +1,77 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us{% endblock %}
+
+{% block content %}
+<section class="relative bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-20 px-6 md:px-16">
+  <div class="max-w-6xl mx-auto text-center">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">About <span class="text-yellow-300">Our Company</span></h1>
+    <p class="text-lg md:text-xl text-gray-100 max-w-3xl mx-auto">
+      We are passionate about crafting digital experiences that empower people and businesses to grow with innovation and creativity.
+    </p>
+  </div>
+</section>
+
+<!-- Mission Section -->
+<section class="py-16 bg-white text-gray-800 px-6 md:px-16">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <img src="/static/Images/2.jpg" alt="Our Mission" class="rounded-2xl shadow-lg w-full object-cover">
+    </div>
+    <div>
+      <h2 class="text-3xl font-bold mb-4 text-indigo-600">Our Mission</h2>
+      <p class="text-gray-600 leading-relaxed mb-4">
+        Our mission is to bridge the gap between ideas and execution through technology and design. We believe in continuous innovation, user-centric solutions, and transparent collaboration.
+      </p>
+      <p class="text-gray-600 leading-relaxed">
+        Every project we take on is a step toward building meaningful connections and making technology accessible to everyone.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="py-16 bg-gray-50 px-6 md:px-16">
+  <div class="max-w-6xl mx-auto text-center mb-10">
+    <h2 class="text-3xl md:text-4xl font-bold text-indigo-600">Meet Our Team</h2>
+    <p class="text-gray-600 mt-3">Our success is driven by creativity, collaboration, and dedication.</p>
+  </div>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <!-- Team Member 1 -->
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+      <img src="https://source.unsplash.com/200x200/?woman,portrait" alt="Team Member" class="w-28 h-28 mx-auto rounded-full mb-4 object-cover">
+      <h3 class="text-xl font-semibold text-gray-800">Bhagirath Gajera</h3>
+      <p class="text-indigo-500 text-sm mb-3">Founder & CEO</p>
+      <p class="text-gray-600 text-sm">Visionary leader passionate about building digital-first solutions.</p>
+    </div>
+
+    <!-- Team Member 2 -->
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+      <img src="https://source.unsplash.com/200x200/?man,developer" alt="Team Member" class="w-28 h-28 mx-auto rounded-full mb-4 object-cover">
+      <h3 class="text-xl font-semibold text-gray-800">Janki Gajera</h3>
+      <p class="text-indigo-500 text-sm mb-3">Lead Developer</p>
+      <p class="text-gray-600 text-sm">Specializes in backend systems and seamless user experiences.</p>
+    </div>
+
+    <!-- Team Member 3 -->
+    <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 p-6 text-center">
+      <img src="/static/Images/1.jpg" alt="Team Member" class="w-28 h-28 mx-auto rounded-full mb-4 object-cover">
+      <h3 class="text-xl font-semibold text-gray-800">Rahul Mehta</h3>
+      <p class="text-indigo-500 text-sm mb-3">UI/UX Designer</p>
+      <p class="text-gray-600 text-sm">Designs interfaces that balance beauty, usability, and purpose.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-16 bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-center px-6">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold mb-4">Join Us on Our Journey</h2>
+    <p class="text-gray-100 mb-6">We’re always looking for passionate individuals and partners who share our vision of innovation and impact.</p>
+    <a href="/contact" class="inline-block bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold py-3 px-6 rounded-full transition duration-300">
+      Contact Us
+    </a>
+  </div>
+</section>
+{% endblock %}
